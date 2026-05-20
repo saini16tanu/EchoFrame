@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  overflow:hidden;
+  background:#050816;
+  font-family:'Orbitron', sans-serif;
+  color:white;
+}
+
+
+.hud{
+  position:absolute;
+  top:20px;
+  left:20px;
+  z-index:10;
+}
+
+
+h1{
+  font-size:48px;
+  font-weight:700;
+
+  letter-spacing:4px;
+
+  color:#7c5cff;
+
+  text-shadow:
+    0 0 10px #7c5cff,
+    0 0 25px #7c5cff,
+    0 0 50px #7c5cff;
+}
+
+
+.score-box{
+  margin-top:14px;
+
+  font-size:24px;
+  font-weight:600;
+
+  color:#ffffff;
+
+  text-shadow:
+    0 0 8px #ffffff,
+    0 0 18px #7c5cff;
+
+  letter-spacing:2px;
+}
+
+
+canvas{
+  display:block;
+}
+
+
+#gameOver{
+  position:fixed;
+  inset:0;
+
+  background:rgba(0,0,0,0.82);
+
+  backdrop-filter:blur(10px);
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.hidden{
+  display:none !important;
+}
+
+
+.card{
+  background:rgba(17,24,39,0.92);
+
+  padding:45px;
+
+  border-radius:28px;
+
+  text-align:center;
+
+  border:1px solid rgba(124,92,255,0.4);
+
+  box-shadow:
+    0 0 25px rgba(124,92,255,0.35),
+    0 0 60px rgba(124,92,255,0.2);
+}
+
+
+.card h2{
+  font-size:52px;
+
+  color:#ff3b3b;
+
+  text-shadow:
+    0 0 12px #ff3b3b,
+    0 0 35px #ff3b3b;
+
+  letter-spacing:3px;
+}
+
+
+button{
+  margin-top:24px;
+
+  padding:15px 30px;
+
+  border:none;
+  border-radius:16px;
+
+  cursor:pointer;
+
+  background:#7c5cff;
+  color:white;
+
+  font-size:18px;
+  font-weight:700;
+
+  font-family:'Orbitron', sans-serif;
+
+  letter-spacing:2px;
+
+  transition:0.3s ease;
+
+  box-shadow:
+    0 0 15px #7c5cff,
+    0 0 35px rgba(124,92,255,0.5);
+}
+
+button:hover{
+  transform:translateY(-3px) scale(1.05);
+
+  box-shadow:
+    0 0 25px #7c5cff,
+    0 0 50px rgba(124,92,255,0.8);
+}
